@@ -17,17 +17,63 @@
       ];
 
       settings = {
+        addons = {
+          chttrans.globalSection.Hotkey = "";
+
+          classicui.globalSection = {
+            Theme = "default-dark";
+            UseAccentColor = false;
+            UseDarkTheme = false;
+          };
+
+          cloudpinyin.globalSection = {
+            Backend = "Baidu";
+            "Toggle Key" = "";
+          };
+
+          keyboard.globalSection = {
+            "Hint Trigger" = "";
+            NextCandidate = "";
+            "One Time Hint Trigger" = "";
+            PrevCandidate = "";
+          };
+
+          pinyin.globalSection = {
+            CloudPinyinEnabled = true;
+            FirstRun = false;
+            ForgetWord = "";
+            NextCandidate = "";
+            PrevCandidate = "";
+          };
+
+          punctuation.globalSection.Hotkey = "";
+
+          quickphrase.globalSection.TriggerKey = "";
+
+          table.globalSection = {
+            ForgetWord = "";
+            LookupPinyinKey = "";
+            ModifyDictionaryKey = "";
+          };
+
+          unicode.globalSection = {
+            DirectUnicodeMode = "";
+            TriggerKey = "";
+          };
+        };
+
         globalOptions = {
           "Behavior/DisabledAddons" = {
             "0" = "clipboard";
           };
 
           Hotkey = {
+            EnumerateWithTriggerKeys = false;
+
             ActivateKeys = "";
             DeactivateKeys = "";
             EnumerateGroupBackwardKeys = "";
             EnumerateGroupForwardKeys = "";
-            EnumerateWithTriggerKeys = false;
             NextCandidate = "";
             NextPage = "";
             PrevCandidate = "";
@@ -56,51 +102,7 @@
 
           "Groups/0/Items/1".Name = "pinyin";
         };
-
-        addons = {
-          chttrans.globalSection.Hotkey = "";
-
-          cloudpinyin.globalSection = {
-            Backend = "Baidu";
-            "Toggle Key" = "";
-          };
-
-          keyboard.globalSection = {
-            "Hint Trigger" = "";
-            NextCandidate = "";
-            "One Time Hint Trigger" = "";
-            PrevCandidate = "";
-          };
-
-          pinyin = {
-            globalSection = {
-              CloudPinyinEnabled = true;
-              FirstRun = false;
-              ForgetWord = "";
-              NextCandidate = "";
-              PrevCandidate = "";
-            };
-
-            sections.CommitRawInput."0" = "Return";
-          };
-
-          punctuation.globalSection.Hotkey = "";
-
-          quickphrase.globalSection.TriggerKey = "";
-
-          table.globalSection = {
-            ForgetWord = "";
-            LookupPinyinKey = "";
-            ModifyDictionaryKey = "";
-          };
-
-          unicode.globalSection = {
-            DirectUnicodeMode = "";
-            TriggerKey = "";
-          };
-        };
       };
-
     };
   };
 }
