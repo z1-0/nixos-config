@@ -51,8 +51,6 @@ in
       skills
     ];
 
-    shellAliases."oc" = "opencode";
-
     sessionVariables = {
       CONTEXT7_API_KEY = "$(cat ${osConfig.age.secrets."context7".path})";
       FIRECRAWL_API_KEY = "$(cat ${osConfig.age.secrets."firecrawl".path})";
@@ -62,8 +60,4 @@ in
       PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS = "true";
     };
   };
-
-  programs.opencode.enable = true;
-
-  programs.pi-coding-agent.enable = true;
 }
