@@ -17,12 +17,16 @@
         "extensions.autoDisableScopes" = 0; # enable all extensions by default
         "intl.locale.requested" = "zh-CN,en-US";
       };
-      extensions.packages = with pkgs.nur.repos.rycee.firefox-addons; [
-        bitwarden
-        buster-captcha-solver
-        kiss-translator
-        ublock-origin
-      ];
+      extensions = {
+        packages = with pkgs.nur.repos.rycee.firefox-addons; [
+          bitwarden
+          buster-captcha-solver
+          kiss-translator
+          ublock-origin
+        ];
+
+        settings."FirefoxColor@mozilla.com".force = true;
+      };
       search = {
         force = true;
         default = "google";

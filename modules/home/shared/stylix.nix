@@ -5,7 +5,7 @@
     noctalia.enable = true;
 
     firefox = {
-      firefoxGnomeTheme.enable = true;
+      colorTheme.enable = true;
       profileNames = [ "default" ];
     };
   };
