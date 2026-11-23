@@ -1,4 +1,7 @@
+{ pkgs, ... }:
 {
+  environment.systemPackages = [ pkgs.libnotify ];
+
   programs = {
     nix-ld.enable = true;
 
