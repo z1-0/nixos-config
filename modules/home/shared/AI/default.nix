@@ -48,6 +48,7 @@ in
       firecrawl-cli
       inputs.self.packages.${system}.tavily-cli
       playwright-driver.browsers
+      rtk
       skills
     ];
 
