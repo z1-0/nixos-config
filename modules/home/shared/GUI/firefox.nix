@@ -21,6 +21,7 @@
         packages = with pkgs.nur.repos.rycee.firefox-addons; [
           bitwarden
           buster-captcha-solver
+          darkreader
           kiss-translator
           ublock-origin
         ];
