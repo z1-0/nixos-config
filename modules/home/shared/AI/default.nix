@@ -9,7 +9,7 @@ let
 in
 {
   imports = [
-    inputs.self.lib.rootTree.data.modules.prompts.content
+    inputs.self.lib.srcTree.data.modules.prompts.content
     inputs.skills.homeModules.default
   ];
 

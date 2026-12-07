@@ -1,6 +1,6 @@
 { inputs, ... }:
 let
-  username = inputs.self.lib.rootTree.data.profile.content.name;
+  username = inputs.self.lib.srcTree.data.profile.content.name;
 in
 {
   i18n.defaultLocale = "zh_CN.UTF-8";

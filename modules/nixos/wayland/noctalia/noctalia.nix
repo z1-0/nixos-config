@@ -1,6 +1,6 @@
 { inputs, lib, ... }:
 let
-  username = inputs.self.lib.rootTree.data.profile.content.name;
+  username = inputs.self.lib.srcTree.data.profile.content.name;
 in
 {
   home-manager.users.${username}.programs.noctalia = {
