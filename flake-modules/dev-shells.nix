@@ -26,13 +26,13 @@
         ++ config.pre-commit.settings.enabledPackages;
       };
 
-      treefmt.programs = lib.genAttrs self.lib.rootTree.data.formatters.content (_: {
+      treefmt.programs = lib.genAttrs self.lib.srcTree.data.formatters.content (_: {
         enable = true;
       });
 
       pre-commit.settings = {
         hooks =
-          lib.genAttrs self.lib.rootTree.data.linters.content (_: {
+          lib.genAttrs self.lib.srcTree.data.linters.content (_: {
             enable = true;
           })
           // {
