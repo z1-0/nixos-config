@@ -23,15 +23,12 @@
 
   home = {
     packages = with pkgs; [
+      agent-browser
       bubblewrap
-      playwright-driver.browsers
       rtk
       skills
     ];
 
-    sessionVariables = {
-      PLAYWRIGHT_BROWSERS_PATH = "${pkgs.playwright-driver.browsers}";
-      PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS = "true";
-    };
+    file.".agents/skills/agent-browser".source = "${pkgs.agent-browser}/skills/agent-browser";
   };
 }
