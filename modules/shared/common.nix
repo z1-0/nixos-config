@@ -6,8 +6,7 @@
     localBinInPath = true;
     pathsToLink = [ "/share/zsh" ];
     systemPackages = with pkgs; [
-      curl
-      vim
+      nvi
       wget
     ];
   };

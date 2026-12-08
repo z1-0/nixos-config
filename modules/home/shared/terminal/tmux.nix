@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  _meta.enable = false;
+
   programs.tmux = {
     enable = true;
     baseIndex = 1;
