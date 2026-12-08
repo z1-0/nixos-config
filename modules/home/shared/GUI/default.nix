@@ -4,10 +4,10 @@ let
 in
 {
   home.packages = with pkgs; [
-    # brave
     inputs.magpie.packages.${system}.default
     telegram-desktop
     wechat
-    libreoffice
   ];
+
+  programs.libreoffice.enable = true;
 }

@@ -15,23 +15,23 @@
       ];
   };
 
+  programs = {
+    gcc.enable = true;
+    bun.enable = true;
+    stylua.enable = true;
+  };
+
   home.packages = with pkgs; [
-    gcc
-    python3
-    tree-sitter
-
-    bun
-    nodejs
-
+    markdownlint-cli2
     nixd
     nixfmt
-    statix
-
-    markdownlint-cli2
+    nodejs
     prettier
+    python3
     shfmt
-    stylua
+    statix
     taplo
+    tree-sitter
   ];
 
   xdg.configFile."nvim" = {

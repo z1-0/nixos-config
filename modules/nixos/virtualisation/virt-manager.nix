@@ -9,8 +9,6 @@ in
   programs.virt-manager.enable = true;
 
   environment = {
-    shellAliases.win = "virsh -c qemu:///system start win && virt-viewer -c qemu:///system -f -w win";
-
     sessionVariables.OSINFO_SYSTEM_DIR = "${pkgs.osinfo-db}/share/osinfo";
 
     systemPackages = with pkgs; [

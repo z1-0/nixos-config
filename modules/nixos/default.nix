@@ -9,10 +9,5 @@
       binfmt = true;
       enable = true;
     };
-
-    localsend = {
-      enable = true;
-      openFirewall = true;
-    };
   };
 }

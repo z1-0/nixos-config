@@ -20,35 +20,29 @@
     ];
 
     packages = with pkgs; [
-      bat
       chafa
-      fd
       ffmpeg
       imagemagick
-      jq
       lazyjournal
       poppler-utils
       resvg
-      ripgrep
-      translate-shell
 
-      atool
-      # atool backends; atool itself only dispatches to these.
-      bzip2
-      cpio
-      gnutar
-      gzip
       lhasa
       lzop
       p7zip
       rar
       unzip
-      xz
       zip
     ];
   };
 
   programs = {
+    atool.enable = true;
+    bat.enable = true;
+    fd.enable = true;
+    fzf.enable = true;
+    jq.enable = true;
+    ripgrep.enable = true;
     zoxide.enable = true;
 
     direnv = {
@@ -62,11 +56,6 @@
       git = true;
     };
 
-    fzf = {
-      enable = true;
-      tmux.enableShellIntegration = true;
-    };
-
     yazi = {
       enable = true;
       shellWrapperName = "y";
@@ -78,5 +67,4 @@
       '';
     };
   };
-
 }

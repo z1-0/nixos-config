@@ -21,14 +21,20 @@
     ];
   };
 
-  home = {
-    packages = with pkgs; [
-      agent-browser
-      bubblewrap
-      rtk
-      skills
-    ];
+  home.packages = with pkgs; [
+    agent-browser
+    bubblewrap
+    rtk
+    skills
+  ];
 
-    file.".agents/skills/agent-browser".source = "${pkgs.agent-browser}/skills/agent-browser";
+  home.file = {
+    ".agents/skills/agent-browser".source = "${pkgs.agent-browser}/skills/agent-browser";
+
+    ".agent-browser/config.json".text = builtins.toJSON {
+      engine = "firefox";
+      executablePath = "${pkgs.firefox}/bin/firefox";
+    };
   };
+
 }
