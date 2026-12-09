@@ -22,6 +22,7 @@
   };
 
   home.packages = with pkgs; [
+    herdr-desktop
     agent-browser
     bubblewrap
     rtk
