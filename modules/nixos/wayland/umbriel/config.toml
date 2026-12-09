@@ -317,6 +317,7 @@ default_pinned = true
 match.app_id = "^wechat$"
 default_floating = true
 default_floating_size_px = { width = 1020, height = 900 }
+default_scratchpad = "wechat"
 
 # Keep game menus inside their window; a focus or workspace keybind releases the pointer.
 # [[window_rule]]
@@ -378,9 +379,25 @@ allow_shortcuts_inhibit = false
 # Tile the scratchpad's windows instead of floating them; takes the [[workspace]] layout keys.
 # layout.mode = "dwindle"
 
+[[scratchpad]]
+name = "firefox"
+spawn_when_empty = "firefox"
+hide_when_empty = true
+
+[[scratchpad]]
+name = "wechat"
+spawn_when_empty = "wechat"
+hide_when_empty = true
+
 # [[window_rule]]
 # match.app_id = "^spotify$"
 # default_scratchpad = "music"
+
+# Keep Firefox's fullscreen video inside its tile or floating window.
+[[window_rule]]
+match.app_id = "^firefox$"
+windowed_fullscreen = true
+default_scratchpad = "firefox"
 
 # Give scratchpad windows their own border colors.
 # [[window_rule]]

@@ -27,6 +27,8 @@
     magpie.url = "github:xuanyayi/magpie-flake";
     magpie.inputs.nixpkgs.follows = "nixpkgs";
 
+    luciole.url = "github:noctalia-dev/luciole";
+
     ah.url = "github:z1-0/ah.sh";
     skills.url = "github:z1-0/skills-nix";
     _.url = "github:z1-0/sylvan";
