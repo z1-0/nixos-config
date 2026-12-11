@@ -331,7 +331,7 @@ default_maximize = true
 
 [[window_rule]]
 match.app_id = "^dev[.]noctalia[.]luciole$"
-default_scratchpad = "file-manager"
+default_scratchpad = "explorer"
 default_focused = true
 
 [[window_rule]]
@@ -421,7 +421,7 @@ hide_when_empty = true
 layout.mode = "scrolling"
 
 [[scratchpad]]
-name = "file-manager"
+name = "explorer"
 spawn_when_empty = "luciole"
 hide_when_empty = true
 layout.mode = "scrolling"

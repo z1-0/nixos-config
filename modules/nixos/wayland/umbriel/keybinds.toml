@@ -1,38 +1,20 @@
 [keybinds]
 
-# ── Launcher & Panels ────────────────────────────────────────
-"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
-"Mod+Comma" = { action = "spawn noctalia msg notification-invoke-latest", repeat = false }
-"Mod+Shift+Comma" = { action = "spawn noctalia msg notification-clear-active", repeat = false }
-"Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+# ── Apps ────────────────────────────────────────────────────
 "Mod+Return" = { action = "spawn ghostty", repeat = false }
+
+# ── Noctalia ────────────────────────────────────────────────
+"Mod+Comma" = { action = "spawn noctalia msg notification-invoke-latest", repeat = false }
+"Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+I" = { action = "spawn noctalia msg caffeine-toggle", repeat = false }
+"Mod+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
+"Mod+Shift+Comma" = { action = "spawn noctalia msg notification-clear-active", repeat = false }
+"Mod+Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "Mod+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold reverse", repeat = false }
-"Mod+Slash" = { action = "cheatsheet-toggle", repeat = false }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Mod+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
-
-# ── Scratchpads ─────────────────────────────────────────────
-"Mod+S" = { action = "scratchpad-toggle stash", repeat = false }
-"Mod+Shift+S" = { action = "window-move-to-scratchpad stash", repeat = false }
-"Mod+Shift+B" = { action = "scratchpad-toggle browser", repeat = false }
-"Mod+Shift+Return" = { action = "scratchpad-toggle terminal", repeat = false }
-"Mod+Shift+C" = { action = "scratchpad-toggle chat", repeat = false }
-"Mod+Shift+F" = { action = "scratchpad-toggle file-manager", repeat = false }
-"Mod+Shift+Slash" = { action = "scratchpad-toggle herd", repeat = false }
-
-# ── Screenshots ──────────────────────────────────────────────
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
-"Mod+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
-"Mod+Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
-
-# ── Idle / Keep Awake ────────────────────────────────────────
-"Mod+I" = { action = "spawn noctalia msg caffeine-toggle", repeat = false }
-
-# ── Window Close / Kill ──────────────────────────────────────
-"Mod+Q" = { action = "window-close", repeat = false }
-"Mod+Shift+Q" = { action = "window-kill", repeat = false }
-
-# ── Volume / Media / Brightness (XF86 keys) ──────────────────
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
 "XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
 "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
@@ -45,44 +27,53 @@
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 
-# ── Focus & Movement (arrows / HJKL: Left Down Up Right) ─────
-"Mod+Left" = "window-focus-left"
+# ── Focus ───────────────────────────────────────────────────
 "Mod+Down" = "window-focus-down"
-"Mod+Up" = "window-focus-up"
-"Mod+Right" = "window-focus-right"
-"Mod+H" = "window-focus-left"
 "Mod+J" = "window-focus-down"
+"Mod+H" = "window-focus-left"
+"Mod+Left" = "window-focus-left"
 "Mod+K" = "window-focus-up"
+"Mod+Up" = "window-focus-up"
 "Mod+L" = "window-focus-right"
-"Mod+Shift+Left" = "column-move-left"
-"Mod+Shift+Right" = "column-move-right"
-"Mod+Shift+Up" = "window-move-up"
-"Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+H" = "column-move-left"
-"Mod+Shift+J" = "window-move-down"
-"Mod+Shift+K" = "window-move-up"
-"Mod+Shift+L" = "column-move-right"
+"Mod+Right" = "window-focus-right"
+"Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+grave" = { action = "workspace-focus-last", repeat = false }
 
-# ── Consume / Resize ─────────────────────────────────────────
-"Mod+Ctrl+Left" = { action = "window-consume-or-expel-left", repeat = false }
-"Mod+Ctrl+Right" = { action = "window-consume-or-expel-right", repeat = false }
+# ── Move & Size ─────────────────────────────────────────────
+"Mod+Alt+Down" = "window-modify-secondary-extent +0.02"
 "Mod+Alt+Left" = "window-modify-primary-extent -0.02"
 "Mod+Alt+Right" = "window-modify-primary-extent +0.02"
 "Mod+Alt+Up" = "window-modify-secondary-extent -0.02"
-"Mod+Alt+Down" = "window-modify-secondary-extent +0.02"
-
-# ── Window State & View ──────────────────────────────────────
-"Mod+D" = { action = "workspace-toggle-show-desktop", repeat = false }
-"Mod+T" = { action = "window-toggle-floating", repeat = false }
-"Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
-"Mod+M" = { action = "window-toggle-maximize", repeat = false }
-"Mod+Shift+M" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod" = { action = "overview-toggle", repeat = false }
-"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+Ctrl+Left" = { action = "window-consume-or-expel-left", repeat = false }
+"Mod+Ctrl+Right" = { action = "window-consume-or-expel-right", repeat = false }
 "Mod+R" = { action = "window-cycle-primary-extent", repeat = false }
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
+"Mod+Shift+Right" = "column-move-right"
 
-# ── Workspaces ───────────────────────────────────────────────
-"Mod+grave" = { action = "workspace-focus-last", repeat = false }
+# ── Windows ─────────────────────────────────────────────────
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Shift+Q" = { action = "window-kill", repeat = false }
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+
+# ── Scratchpad ──────────────────────────────────────────────
+"Mod+S" = { action = "scratchpad-toggle stash", repeat = false }
+"Mod+Shift+B" = { action = "scratchpad-toggle browser", repeat = false }
+"Mod+Shift+C" = { action = "scratchpad-toggle chat", repeat = false }
+"Mod+Shift+E" = { action = "scratchpad-toggle explorer", repeat = false }
+"Mod+Shift+Return" = { action = "scratchpad-toggle terminal", repeat = false }
+"Mod+Shift+S" = { action = "window-move-to-scratchpad stash", repeat = false }
+"Mod+Shift+Slash" = { action = "scratchpad-toggle herd", repeat = false }
+
+# ── Workspaces ──────────────────────────────────────────────
 "Mod+1" = "workspace-switch 1"
 "Mod+2" = "workspace-switch 2"
 "Mod+3" = "workspace-switch 3"
@@ -92,6 +83,7 @@
 "Mod+7" = "workspace-switch 7"
 "Mod+8" = "workspace-switch 8"
 "Mod+9" = "workspace-switch 9"
+"Mod+D" = { action = "workspace-toggle-show-desktop", repeat = false }
 "Mod+Shift+1" = "window-move-to-workspace 1"
 "Mod+Shift+2" = "window-move-to-workspace 2"
 "Mod+Shift+3" = "window-move-to-workspace 3"
@@ -102,33 +94,8 @@
 "Mod+Shift+8" = "window-move-to-workspace 8"
 "Mod+Shift+9" = "window-move-to-workspace 9"
 
-# ── Tab Group Submap ────────────────────────────────────────────────────
-"Mod+G" = { action = "submap group", repeat = false }
-"submap[group],Mod+Left" = "column-focus-tab-previous"
-"submap[group],Mod+Right" = "column-focus-tab-next"
-"submap[group],Mod+H" = "column-focus-tab-previous"
-"submap[group],Mod+L" = "column-focus-tab-next"
-"submap[group],Mod+1" = "column-focus-tab 1"
-"submap[group],Mod+2" = "column-focus-tab 2"
-"submap[group],Mod+3" = "column-focus-tab 3"
-"submap[group],Mod+4" = "column-focus-tab 4"
-"submap[group],Mod+5" = "column-focus-tab 5"
-"submap[group],Mod+6" = "column-focus-tab 6"
-"submap[group],Mod+7" = "column-focus-tab 7"
-"submap[group],Mod+8" = "column-focus-tab 8"
-"submap[group],Mod+9" = "column-focus-tab 9"
-"submap[group],Mod+T" = { action = "column-toggle-tabbed", repeat = false }
-"submap[group],Mod+Shift+Left" = "column-move-tab-previous"
-"submap[group],Mod+Shift+Right" = "column-move-tab-next"
-"submap[group],Mod+Shift+H" = "column-move-tab-previous"
-"submap[group],Mod+Shift+L" = "column-move-tab-next"
-"submap[group],Mod+Shift+1" = "column-move-to-workspace 1"
-"submap[group],Mod+Shift+2" = "column-move-to-workspace 2"
-"submap[group],Mod+Shift+3" = "column-move-to-workspace 3"
-"submap[group],Mod+Shift+4" = "column-move-to-workspace 4"
-"submap[group],Mod+Shift+5" = "column-move-to-workspace 5"
-"submap[group],Mod+Shift+6" = "column-move-to-workspace 6"
-"submap[group],Mod+Shift+7" = "column-move-to-workspace 7"
-"submap[group],Mod+Shift+8" = "column-move-to-workspace 8"
-"submap[group],Mod+Shift+9" = "column-move-to-workspace 9"
-"submap[group],Escape" = "submap reset"
+# ── Overview ────────────────────────────────────────────────
+"Mod" = { action = "overview-toggle", repeat = false }
+
+# ── System ──────────────────────────────────────────────────
+"Mod+Slash" = { action = "cheatsheet-toggle", repeat = false }
