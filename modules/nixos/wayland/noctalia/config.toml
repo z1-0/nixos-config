@@ -88,6 +88,3 @@ action = "lock_and_suspend"
 [theme.templates]
 enable_builtin_templates = false
 enable_community_templates = false
-
-[notifications]
-timeout = 0
