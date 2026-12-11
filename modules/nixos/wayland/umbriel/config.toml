@@ -28,7 +28,7 @@ files = []
 # https://docs.noctalia.dev/umbriel/configuration/#general
 #
 [general]
-autostart = ["noctalia"]
+autostart = ["noctalia", "magpie tray"]
 focus_on_activate = true
 # xwayland = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
@@ -315,9 +315,29 @@ default_pinned = true
 
 [[window_rule]]
 match.app_id = "^wechat$"
-default_floating = true
-default_floating_size_px = { width = 1020, height = 900 }
-default_scratchpad = "wechat"
+default_scratchpad = "chat"
+default_focused = true
+
+[[window_rule]]
+match.app_id = "^org[.]telegram[.]desktop$"
+default_scratchpad = "chat"
+default_focused = true
+
+[[window_rule]]
+match.app_id = "^firefox$"
+default_scratchpad = "browser"
+default_focused = true
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "^dev[.]noctalia[.]luciole$"
+default_scratchpad = "file-manager"
+default_focused = true
+
+[[window_rule]]
+match.app_id = "^herd-desktop$"
+default_scratchpad = "herd"
+default_focused = true
 
 # Keep game menus inside their window; a focus or workspace keybind releases the pointer.
 # [[window_rule]]
@@ -380,24 +400,41 @@ allow_shortcuts_inhibit = false
 # layout.mode = "dwindle"
 
 [[scratchpad]]
-name = "firefox"
-spawn_when_empty = "firefox"
-hide_when_empty = true
+name = "stash"
+layout.mode = "scrolling"
 
 [[scratchpad]]
-name = "wechat"
-spawn_when_empty = "wechat"
+name = "browser"
+spawn_when_empty = "firefox"
 hide_when_empty = true
+layout.mode = "scrolling"
+
+[[scratchpad]]
+name = "terminal"
+spawn_when_empty = "ghostty"
+hide_when_empty = true
+layout.mode = "scrolling"
+
+[[scratchpad]]
+name = "chat"
+hide_when_empty = true
+layout.mode = "scrolling"
+
+[[scratchpad]]
+name = "file-manager"
+spawn_when_empty = "luciole"
+hide_when_empty = true
+layout.mode = "scrolling"
+
+[[scratchpad]]
+name = "herd"
+spawn_when_empty = "herd-app"
+hide_when_empty = true
+layout.mode = "scrolling"
 
 # [[window_rule]]
 # match.app_id = "^spotify$"
 # default_scratchpad = "music"
-
-# Keep Firefox's fullscreen video inside its tile or floating window.
-[[window_rule]]
-match.app_id = "^firefox$"
-windowed_fullscreen = true
-default_scratchpad = "firefox"
 
 # Give scratchpad windows their own border colors.
 # [[window_rule]]

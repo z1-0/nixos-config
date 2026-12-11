@@ -1,25 +1,32 @@
 [keybinds]
 
 # ── Launcher & Panels ────────────────────────────────────────
-"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Mod+Comma" = { action = "spawn noctalia msg notification-invoke-latest", repeat = false }
 "Mod+Shift+Comma" = { action = "spawn noctalia msg notification-clear-active", repeat = false }
 "Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+Return" = { action = "spawn ghostty", repeat = false }
-"Mod+Shift+Return" = { action = "spawn ghostty +toggle-quick-terminal", repeat = false }
 "Mod+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold reverse", repeat = false }
 "Mod+Slash" = { action = "cheatsheet-toggle", repeat = false }
 "Mod+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
 
 # ── Scratchpads ─────────────────────────────────────────────
-"Mod+B" = { action = "scratchpad-toggle firefox", repeat = false }
-"Mod+C" = { action = "scratchpad-toggle wechat", repeat = false }
+"Mod+S" = { action = "scratchpad-toggle stash", repeat = false }
+"Mod+Shift+S" = { action = "window-move-to-scratchpad stash", repeat = false }
+"Mod+Shift+B" = { action = "scratchpad-toggle browser", repeat = false }
+"Mod+Shift+Return" = { action = "scratchpad-toggle terminal", repeat = false }
+"Mod+Shift+C" = { action = "scratchpad-toggle chat", repeat = false }
+"Mod+Shift+F" = { action = "scratchpad-toggle file-manager", repeat = false }
+"Mod+Shift+Slash" = { action = "scratchpad-toggle herd", repeat = false }
 
 # ── Screenshots ──────────────────────────────────────────────
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Mod+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
 "Mod+Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+
+# ── Idle / Keep Awake ────────────────────────────────────────
+"Mod+I" = { action = "spawn noctalia msg caffeine-toggle", repeat = false }
 
 # ── Window Close / Kill ──────────────────────────────────────
 "Mod+Q" = { action = "window-close", repeat = false }
@@ -70,11 +77,12 @@
 "Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+M" = { action = "window-toggle-maximize", repeat = false }
 "Mod+Shift+M" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod" = { action = "overview-toggle", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+R" = { action = "window-cycle-primary-extent", repeat = false }
 
 # ── Workspaces ───────────────────────────────────────────────
+"Mod+grave" = { action = "workspace-focus-last", repeat = false }
 "Mod+1" = "workspace-switch 1"
 "Mod+2" = "workspace-switch 2"
 "Mod+3" = "workspace-switch 3"
