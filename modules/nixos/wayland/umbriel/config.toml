@@ -335,7 +335,7 @@ default_scratchpad = "explorer"
 default_focused = true
 
 [[window_rule]]
-match.app_id = "^herd-desktop$"
+match.app_id = "^herdr-app$"
 default_scratchpad = "herd"
 default_focused = true
 
@@ -428,7 +428,7 @@ layout.mode = "scrolling"
 
 [[scratchpad]]
 name = "herd"
-spawn_when_empty = "herd-app"
+spawn_when_empty = "herdr-app"
 hide_when_empty = true
 layout.mode = "scrolling"
 
