@@ -24,7 +24,7 @@
     treefmt-nix.url = "github:numtide/treefmt-nix";
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
 
-    magpie.url = "github:xuanyayi/magpie-flake";
+    magpie.url = "github:yetone/magpie-releases";
     magpie.inputs.nixpkgs.follows = "nixpkgs";
 
     luciole.url = "github:noctalia-dev/luciole";

@@ -7,11 +7,11 @@
         "srctree": "srctree_2"
       },
       "locked": {
-        "lastModified": 1796993856,
-        "narHash": "sha256-IDsgEHxBU5m+K6QVZ0o8e+azwWxogXVvmFA1z4xdNvg=",
+        "lastModified": 1797177882,
+        "narHash": "sha256-W/XrurYlcZb14DA1MDSU6A+F4ymWvRdGy1remeSwtmw=",
         "owner": "z1-0",
         "repo": "sylvan",
-        "rev": "566c3caa46cd6dedac8bff5fab0ecb3f86d64cdb",
+        "rev": "1e85d192ec4849f494e6091952725d9b7e812f13",
         "type": "github"
       },
       "original": {
@@ -393,34 +393,16 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797038586,
-        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
-        "type": "github"
-      }
-    },
-    "luciole": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_4"
-      },
-      "locked": {
-        "lastModified": 1797048046,
-        "narHash": "sha256-LLxM+XUcoY6ZVkedzvTP2kV8vuM1xyk0zhxpt65eP0I=",
-        "owner": "noctalia-dev",
-        "repo": "luciole",
-        "rev": "725d8710cb2818d6b7d3ac4aed89ca6f1c7f739e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "noctalia-dev",
-        "repo": "luciole",
         "type": "github"
       }
     },
@@ -431,16 +413,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797021389,
-        "narHash": "sha256-tmTxAAvEf1WwT++ukJj/5C5/JdTsSGsPXL5FBveSUCY=",
-        "owner": "xuanyayi",
-        "repo": "magpie-flake",
-        "rev": "f76929e81bfa9f0fdfdcb7e7bc3096f3caf8662f",
+        "lastModified": 1797179342,
+        "narHash": "sha256-bz14IfZd1Tm5ZC9NQqoCGFvJ6ARebQl+japOqM8oHr8=",
+        "owner": "yetone",
+        "repo": "magpie-releases",
+        "rev": "98cb01445a7e51e5781a5da9480fb7492710abb1",
         "type": "github"
       },
       "original": {
-        "owner": "xuanyayi",
-        "repo": "magpie-flake",
+        "owner": "yetone",
+        "repo": "magpie-releases",
         "type": "github"
       }
     },
@@ -484,14 +466,14 @@
     },
     "nix-darwin": {
       "inputs": {
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1797049287,
-        "narHash": "sha256-/yr7V0tJzNGnTlTKwgC9R4iTCGrxPJGntqD9C9vg/Qw=",
+        "lastModified": 1797128794,
+        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "7204741c725648d4b954553c856139a7569a379f",
+        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
         "type": "github"
       },
       "original": {
@@ -521,11 +503,11 @@
     "nixos-hardware": {
       "flake": false,
       "locked": {
-        "lastModified": 1796906369,
-        "narHash": "sha256-vEeIESsXzY8A7cbv5ZdZ47ManqEcfrxcX6qUUvoxqQU=",
+        "lastModified": 1797081500,
+        "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "0837393fc236f9decb96b58db40e637cef852410",
+        "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
         "type": "github"
       },
       "original": {
@@ -596,19 +578,6 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
-      }
-    },
-    "nixpkgs_5": {
-      "locked": {
         "lastModified": 1796122893,
         "narHash": "sha256-uQzpsz0bX2OFFM/SyUbvl4N3J5nL1sd1f97MCLuWV3M=",
         "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
@@ -620,7 +589,7 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs_6": {
+    "nixpkgs_5": {
       "locked": {
         "lastModified": 1796840808,
         "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
@@ -644,11 +613,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797058428,
-        "narHash": "sha256-ElVdodpRRBYZ4lEcTzzsy2qnl1i/WTsXvise+542jS0=",
+        "lastModified": 1797178501,
+        "narHash": "sha256-1R/SPnMQ19WtNSt/d7zeMbTg0Ml3mp5QWzP7oUDoeCQ=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "5fcf9b6edf9e3a6ecb98a5fe26c4cf8a001f1936",
+        "rev": "7d5716304a121d836dbe67ba15555390ddf6cc8b",
         "type": "github"
       },
       "original": {
@@ -689,11 +658,10 @@
         "ah": "ah",
         "git-hooks-nix": "git-hooks-nix_2",
         "home-manager": "home-manager",
-        "luciole": "luciole",
         "magpie": "magpie",
         "nix-darwin": "nix-darwin",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": "nixpkgs_6",
+        "nixpkgs": "nixpkgs_5",
         "nur": "nur",
         "skills": "skills",
         "stylix": "stylix",
