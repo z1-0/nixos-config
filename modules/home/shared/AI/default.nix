@@ -22,7 +22,8 @@
   };
 
   home.packages = with pkgs; [
-    herdr-desktop
+    t3code
+    orca
     agent-browser
     bubblewrap
     rtk

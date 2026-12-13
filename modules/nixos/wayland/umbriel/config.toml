@@ -334,11 +334,6 @@ match.app_id = "^dev[.]noctalia[.]luciole$"
 default_scratchpad = "explorer"
 default_focused = true
 
-[[window_rule]]
-match.app_id = "^herdr-app$"
-default_scratchpad = "herd"
-default_focused = true
-
 # Keep game menus inside their window; a focus or workspace keybind releases the pointer.
 # [[window_rule]]
 # match.app_id = "^steam_app_.*$"
@@ -423,12 +418,6 @@ layout.mode = "scrolling"
 [[scratchpad]]
 name = "explorer"
 spawn_when_empty = "luciole"
-hide_when_empty = true
-layout.mode = "scrolling"
-
-[[scratchpad]]
-name = "herd"
-spawn_when_empty = "herdr-app"
 hide_when_empty = true
 layout.mode = "scrolling"
 
