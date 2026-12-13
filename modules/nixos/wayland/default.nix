@@ -1,6 +1,10 @@
 { pkgs, ... }:
 {
-  environment.systemPackages = [
-    pkgs.wl-clipboard
+  environment.systemPackages = with pkgs; [
+    wl-clipboard
+    luciole
   ];
+
+  # GVfs backs Trash and remote folders (sftp, smb, WebDAV).
+  services.gvfs.enable = true;
 }
