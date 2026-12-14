@@ -6,7 +6,11 @@
     localBinInPath = true;
     pathsToLink = [ "/share/zsh" ];
     systemPackages = with pkgs; [
+      file
+      lsof
       nvi
+      openssl
+      tree
       wget
     ];
   };
