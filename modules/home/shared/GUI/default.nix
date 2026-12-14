@@ -5,6 +5,8 @@ in
 {
   home.packages = with pkgs; [
     inputs.magpie.packages.${system}.default
+    imv
+    mpv
     telegram-desktop
     wechat
   ];
