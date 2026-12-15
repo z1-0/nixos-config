@@ -7,14 +7,15 @@
 "Mod+Comma" = { action = "spawn noctalia msg notification-invoke-latest", repeat = false }
 "Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+I" = { action = "spawn noctalia msg caffeine-toggle", repeat = false }
+"Mod+N" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Mod+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
 "Mod+Shift+Comma" = { action = "spawn noctalia msg notification-clear-active", repeat = false }
 "Mod+Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "Mod+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold reverse", repeat = false }
 "Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Mod+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
-"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
-"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
 "XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
 "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
