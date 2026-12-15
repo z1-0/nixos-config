@@ -88,3 +88,24 @@ action = "lock_and_suspend"
 [theme.templates]
 enable_builtin_templates = false
 enable_community_templates = false
+
+[bar.default]
+start = ["launcher", "wallpaper", "workspaces", "scratchpad"]
+end = [
+  "media",
+  "tray",
+  "notifications",
+  "network",
+  "bluetooth",
+  "volume",
+  "brightness",
+  "battery",
+  "control-center",
+]
+
+[widget.media]
+hide_when_no_media = true
+hide_when_idle = true
+
+[widget.scratchpad]
+type = "samxu29/umbriel-scratchpad:bar"

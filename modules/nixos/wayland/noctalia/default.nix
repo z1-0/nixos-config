@@ -16,7 +16,6 @@ in
       plugins = {
         enabled = [
           "noctalia/notes"
-          "jslandau/unified-taskbar"
           "samxu29/umbriel-scratchpad"
         ];
         auto_update = "none";
