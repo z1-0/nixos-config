@@ -18,6 +18,9 @@
       "mattpocock/skills"
       "mrgediao/shuorenhua"
       "vercel-labs/skills"
+      { src = inputs.zskills; }
+      { src = pkgs.agent-browser + "/skills/agent-browser"; }
+      { src = pkgs.agent-browser + "/skill-data/core"; }
     ];
   };
 
@@ -31,8 +34,6 @@
   ];
 
   home.file = {
-    ".agents/skills/agent-browser".source = "${pkgs.agent-browser}/skills/agent-browser";
-
     ".agent-browser/config.json".text = builtins.toJSON {
       engine = "firefox";
       executablePath = "${pkgs.firefox}/bin/firefox";

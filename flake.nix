@@ -19,6 +19,11 @@
       flake = false;
     };
 
+    zskills = {
+      url = "github:z1-0/zskills";
+      flake = false;
+    };
+
     agenix.url = "github:ryantm/agenix";
     agenix.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -39,6 +44,7 @@
 
     ah.url = "github:z1-0/ah.sh";
     skills.url = "github:z1-0/skills-nix";
+
     _.url = "github:z1-0/sylvan";
   };
 
