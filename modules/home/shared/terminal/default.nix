@@ -23,7 +23,6 @@
       chafa
       ffmpeg
       imagemagick
-      lazyjournal
       poppler-utils
       resvg
 

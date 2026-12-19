@@ -17,9 +17,4 @@ in
       "$HOME/.cache/npm/global/bin"
     ];
   };
-
-  xdg.userDirs = {
-    enable = true;
-    createDirectories = true;
-  };
 }

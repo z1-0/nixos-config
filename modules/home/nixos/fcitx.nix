@@ -1,7 +1,5 @@
 { pkgs, ... }:
 {
-  gtk.enable = true;
-
   home.sessionVariables.QT_IM_MODULES = "wayland;fcitx";
 
   i18n.inputMethod = {
