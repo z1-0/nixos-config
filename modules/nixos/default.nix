@@ -1,13 +1,24 @@
-{ pkgs, ... }:
+{ inputs, ... }:
+let
+  username = inputs.self.lib.srcTree.data.profile.content.name;
+in
 {
-  environment.systemPackages = [ pkgs.libnotify ];
+  i18n.defaultLocale = "zh_CN.UTF-8";
 
-  programs = {
-    nix-ld.enable = true;
+  users.users.${username}.extraGroups = [
+    "wheel"
+    "audio"
+    "video"
+    "kvm"
+    "networkmanager"
+  ];
 
-    appimage = {
-      binfmt = true;
-      enable = true;
-    };
+  services = {
+    envfs.enable = true;
+    fwupd.enable = true;
+    power-profiles-daemon.enable = true;
+    resolved.enable = true;
+    udisks2.enable = true;
+    upower.enable = true;
   };
 }
