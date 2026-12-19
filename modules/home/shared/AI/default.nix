@@ -26,18 +26,8 @@
 
   home.packages = with pkgs; [
     t3code
-    orca
     agent-browser
-    bubblewrap
     rtk
     skills
   ];
-
-  home.file = {
-    ".agent-browser/config.json".text = builtins.toJSON {
-      engine = "firefox";
-      executablePath = "${pkgs.firefox}/bin/firefox";
-    };
-  };
-
 }
