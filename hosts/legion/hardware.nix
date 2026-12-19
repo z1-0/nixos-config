@@ -57,13 +57,6 @@ in
     };
   };
 
-  swapDevices = [
-    {
-      device = "/var/lib/swapfile";
-      size = 8 * 1024;
-    }
-  ];
-
   hardware = {
     nvidia.prime = {
       intelBusId = "PCI:00:02:0";
