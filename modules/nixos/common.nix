@@ -35,4 +35,9 @@ in
     udisks2.enable = true;
     upower.enable = true;
   };
+
+  systemd.oomd = {
+    enableRootSlice = true;
+    enableUserSlices = true;
+  };
 }
