@@ -7,18 +7,8 @@ in
 
   networking = {
     dhcpcd.enable = false;
-    nameservers = [
-      "223.5.5.5"
-      "119.29.29.29"
-    ];
-    networkmanager = {
-      enable = true;
-      dns = "none";
-    };
-    firewall = {
-      enable = true;
-      checkReversePath = false;
-    };
+    firewall.enable = true;
+    networkmanager.enable = true;
   };
 
   users.users.${username}.extraGroups = [
@@ -31,7 +21,9 @@ in
 
   services = {
     envfs.enable = true;
+    fwupd.enable = true;
     power-profiles-daemon.enable = true;
+    resolved.enable = true;
     udisks2.enable = true;
     upower.enable = true;
   };

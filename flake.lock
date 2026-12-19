@@ -936,11 +936,11 @@
     "zskills": {
       "flake": false,
       "locked": {
-        "lastModified": 1797695723,
-        "narHash": "sha256-GgS3XsopBn4lWudcJG9PTOJm0xk4+itAkIetUO7Ie+g=",
+        "lastModified": 1797706425,
+        "narHash": "sha256-KVhGYJdsBb7nk/OVOvgwNbDuMP0WDKxquX9L1dzLYys=",
         "owner": "z1-0",
         "repo": "zskills",
-        "rev": "011ea5cc749a37f999bf75afbf8296d035c75b58",
+        "rev": "81b62eac6ab1a96fc1d0fcd4eac94e41e0af75a0",
         "type": "github"
       },
       "original": {
