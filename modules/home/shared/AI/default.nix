@@ -25,7 +25,6 @@
   };
 
   home.packages = with pkgs; [
-    t3code
     agent-browser
     rtk
     skills
