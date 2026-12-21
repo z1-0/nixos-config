@@ -1,4 +1,7 @@
 { inputs, pkgs, ... }:
+let
+  llm = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system};
+in
 {
   imports = [
     inputs.self.lib.srcTree.data.modules.prompts.content
@@ -18,15 +21,15 @@
       "mattpocock/skills"
       "mrgediao/shuorenhua"
       "vercel-labs/skills"
+      { src = llm.agent-browser + "/share/agent-browser/skills/agent-browser"; }
+      { src = llm.agent-browser + "/share/agent-browser/skill-data/core"; }
       { src = inputs.zskills; }
-      { src = pkgs.agent-browser + "/skills/agent-browser"; }
-      { src = pkgs.agent-browser + "/skill-data/core"; }
     ];
   };
 
-  home.packages = with pkgs; [
-    agent-browser
-    rtk
-    skills
+  home.packages = [
+    llm.agent-browser
+    llm.rtk
+    llm.skills
   ];
 }
