@@ -8,4 +8,6 @@ in
     telegram-desktop
     wechat
   ];
+
+  programs.chromium.enable = true;
 }
