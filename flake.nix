@@ -44,6 +44,7 @@
 
     ah.url = "github:z1-0/ah.sh";
     skills.url = "github:z1-0/skills-nix";
+    llm-agents.url = "github:numtide/llm-agents.nix";
 
     _.url = "github:z1-0/sylvan";
   };
