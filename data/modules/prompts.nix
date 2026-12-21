@@ -1,4 +1,15 @@
 { lib, config, ... }:
+let
+  paths = [
+    ".agents/AGENTS.md"
+    ".claude/CLAUDE.md"
+    ".codex/AGENTS.md"
+    ".config/opencode/AGENTS.md"
+    ".fx/AGENTS.md"
+    ".gemini/GEMINI.md"
+    ".pi/agent/AGENTS.md"
+  ];
+in
 {
   options.prompts = {
     source = lib.mkOption {
@@ -7,19 +18,7 @@
     };
   };
 
-  config.home.file = lib.listToAttrs (
-    map
-      (filePath: {
-        name = filePath;
-        value.source = config.prompts.source;
-      })
-      [
-        ".agents/AGENTS.md"
-        ".claude/CLAUDE.md"
-        ".codex/AGENTS.md"
-        ".config/opencode/AGENTS.md"
-        ".gemini/GEMINI.md"
-        ".pi/agent/AGENTS.md"
-      ]
-  );
+  config.home.file = lib.genAttrs paths (_: {
+    source = config.prompts.source;
+  });
 }
