@@ -1,5 +1,22 @@
-{ pkgs, ... }:
 {
+  lib,
+  pkgs,
+  ...
+}:
+{
+  # xdg.mimeApps is Linux-only.
+  xdg.mimeApps = lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
+    enable = true;
+    defaultApplications = {
+      "text/html" = "firefox.desktop";
+      "application/xhtml+xml" = "firefox.desktop";
+      "x-scheme-handler/http" = "firefox.desktop";
+      "x-scheme-handler/https" = "firefox.desktop";
+      "x-scheme-handler/about" = "firefox.desktop";
+      "x-scheme-handler/unknown" = "firefox.desktop";
+    };
+  };
+
   programs.firefox = {
     enable = true;
     languagePacks = [
