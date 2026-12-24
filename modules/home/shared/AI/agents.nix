@@ -7,10 +7,18 @@ in
     enable = true;
     mutableSettings = true;
     package = llm.claude-code;
-    settings.attribution = {
-      commit = "";
-      sessionUrl = false;
+    settings = {
+      attribution = {
+        commit = "";
+        sessionUrl = false;
+      };
     };
+  };
+
+  programs.codex = {
+    enable = true;
+    mutableSettings = true;
+    package = llm.codex;
   };
 
   programs.opencode = {
