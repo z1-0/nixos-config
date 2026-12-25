@@ -2,6 +2,8 @@
 let
   username = inputs.self.lib.srcTree.data.profile.content.name;
   baseSettings = lib.importTOML ./config.toml;
+  # Leaf-level defaults let Stylix override single keys without replacing whole TOML tables.
+  defaultSettings = lib.mapAttrsRecursive (_: value: lib.mkDefault value) baseSettings;
 in
 {
   programs.noctalia = {
@@ -12,7 +14,7 @@ in
   home-manager.users.${username}.programs.noctalia = {
     enable = true;
 
-    settings = baseSettings // {
+    settings = defaultSettings // {
       plugins = {
         enabled = [
           "noctalia/notes"
