@@ -5,8 +5,9 @@
   ];
 
   hardware = {
+    enableAllFirmware = false;
     enableAllHardware = true;
-    enableAllFirmware = true;
+    enableRedistributableFirmware = true;
     bluetooth = {
       enable = true;
       powerOnBoot = true;
