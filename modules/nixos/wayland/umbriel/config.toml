@@ -325,7 +325,7 @@ default_focused = true
 
 [[window_rule]]
 match.app_id = "^firefox$"
-default_scratchpad = "browser"
+default_workspace = 1
 default_focused = true
 default_maximize = true
 
@@ -396,12 +396,6 @@ allow_shortcuts_inhibit = false
 
 [[scratchpad]]
 name = "stash"
-layout.mode = "scrolling"
-
-[[scratchpad]]
-name = "browser"
-spawn_when_empty = "firefox"
-hide_when_empty = true
 layout.mode = "scrolling"
 
 [[scratchpad]]

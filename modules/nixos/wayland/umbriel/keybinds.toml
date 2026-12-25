@@ -66,10 +66,9 @@
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
 
 # ── Scratchpad ──────────────────────────────────────────────
+"Mod+C" = { action = "scratchpad-toggle chat", repeat = false }
+"Mod+E" = { action = "scratchpad-toggle explorer", repeat = false }
 "Mod+S" = { action = "scratchpad-toggle stash", repeat = false }
-"Mod+Shift+B" = { action = "scratchpad-toggle browser", repeat = false }
-"Mod+Shift+C" = { action = "scratchpad-toggle chat", repeat = false }
-"Mod+Shift+E" = { action = "scratchpad-toggle explorer", repeat = false }
 "Mod+Shift+Return" = { action = "scratchpad-toggle terminal", repeat = false }
 "Mod+Shift+S" = { action = "window-move-to-scratchpad stash", repeat = false }
 # ── Workspaces ──────────────────────────────────────────────
