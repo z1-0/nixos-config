@@ -12,8 +12,12 @@ let
 
   keybindsFile = pkgs.writeText "keybinds.toml" (builtins.readFile ./keybinds.toml);
 
+  umbrielPkg = config.programs.umbriel.package;
+
   configFile = pkgs.replaceVars ./config.toml {
     inherit keybindsFile;
+    borderEffect = "${umbrielPkg}/share/umbriel/effects/border/pulse/effect.toml";
+    cursorEffect = "${umbrielPkg}/share/umbriel/effects/cursor/trail/effect.toml";
     inherit (palette)
       base00
       base01
