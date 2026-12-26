@@ -18,10 +18,7 @@
       devShells.default = pkgs.mkShellNoCC {
         inherit (config.pre-commit) shellHook;
 
-        packages = [
-          pkgs.just
-          config.treefmt.build.wrapper
-        ]
+        packages = [ config.treefmt.build.wrapper ]
         ++ (lib.attrValues config.treefmt.build.programs)
         ++ config.pre-commit.settings.enabledPackages;
       };
